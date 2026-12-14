@@ -15,7 +15,7 @@ A beginner-friendly Flask and SQLite demonstration of identity and access manage
 2. Create a virtual environment: `python -m venv .venv`
 3. Activate it: Windows `.venv\Scripts\activate` / macOS or Linux `source .venv/bin/activate`
 4. Install dependencies: `pip install -r requirements.txt`
-5. Set `FLASK_SECRET_KEY` to a long, randomly generated value before starting the application, and set `IAM_ADMIN_PASSWORD` before initializing a new database.git
+5. Set `FLASK_SECRET_KEY` to a long, randomly generated value before starting the application, and set `IAM_ADMIN_PASSWORD` before initializing a new database
 6. Start: `python app.py`
 7. Open `http://127.0.0.1:5000`.
 
